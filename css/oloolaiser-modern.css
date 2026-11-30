@@ -530,3 +530,92 @@ h1, h2, h3, h4, h5, h6 {
 .probootstrap-section .container {
   max-width: 100% !important;
 }
+
+/* ---------- Mobile / responsive polish ---------- */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Navbar brand/logo must not overflow on phones */
+.probootstrap-navbar .navbar-brand img {
+  max-width: 180px !important;
+  height: auto !important;
+  transform: none !important;
+}
+@media (max-width: 575.98px) {
+  .probootstrap-navbar .navbar-brand img {
+    max-width: 140px !important;
+  }
+  .probootstrap-navbar .navbar-brand {
+    font-size: 20px !important;
+  }
+  .probootstrap-navbar .navbar-nav > li > a {
+    font-size: 12px !important;
+    padding: 0.6rem 0.85rem !important;
+  }
+}
+
+/* Hero heading sizes on phones */
+.flexslider .probootstrap-heading {
+  font-size: 30px !important;
+  line-height: 1.3 !important;
+}
+@media (max-width: 575.98px) {
+  .flexslider .probootstrap-heading { font-size: 24px !important; }
+  .probootstrap-slider-text { padding: 3.5em 0 !important; }
+}
+
+/* Section headings on phones */
+.section-heading h2 {
+  font-size: 26px !important;
+  line-height: 1.35 !important;
+}
+@media (max-width: 575.98px) {
+  .section-heading h2 { font-size: 20px !important; }
+  .section-heading { margin-bottom: 40px !important; }
+  .probootstrap-section { padding: 3.2em 0 !important; }
+}
+
+/* Buttons full-width + touch-friendly on phones */
+.btn {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+@media (max-width: 575.98px) {
+  .btn.btn-lg, .probootstrap-cta .btn {
+    width: 100%;
+    max-width: 100%;
+  }
+  .probootstrap-cta h2 { float: none !important; width: 100% !important; text-align: center !important; margin-bottom: 20px !important; }
+}
+
+/* Contact page: map + form stack cleanly on phones */
+#probootstrap-content > h2, #probootstrap-content > p { text-align: left; }
+.probootstrap-form .form-control { min-height: 48px; font-size: 16px; } /* prevents iOS zoom on focus */
+.probootstrap-form textarea.form-control { min-height: 150px; }
+
+/* Events sports cards */
+.sport-card { border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 16px; background: var(--light-maroon); box-shadow: var(--shadow); }
+.sport-card img { width: 100%; height: 180px; object-fit: cover; border-radius: var(--radius-sm); margin-bottom: 12px; }
+.sport-card h3 { font-size: 18px; margin-bottom: 8px; }
+.sport-card p { font-size: 14px; margin-bottom: 0; color: var(--body); }
+@media (max-width: 575.98px) {
+  .sport-card img { height: 140px; }
+}
+
+/* Events video wrapper - keep contained on phones */
+.events video { width: 100%; height: auto; display: block; }
+
+/* Footer widgets stack on phones */
+.probootstrap-footer-widget { margin-bottom: 30px; }
+
+/* Counters - stack single column on phones */
+.probootstrap-counter-wrap { width: 100% !important; float: none !important; }
